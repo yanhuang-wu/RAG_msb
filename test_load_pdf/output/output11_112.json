@@ -1,0 +1,42 @@
+{
+    "id": null,
+    "metadata": {
+        "source": "./layout-parser-paper.pdf",
+        "detection_class_prob": 0.8476020097732544,
+        "coordinates": {
+            "points": [
+                [
+                    366.2454833984375,
+                    723.3281788888892
+                ],
+                [
+                    366.2454833984375,
+                    751.0020677777782
+                ],
+                [
+                    1292.7213134765625,
+                    751.0020677777782
+                ],
+                [
+                    1292.7213134765625,
+                    723.3281788888892
+                ]
+            ],
+            "system": "PixelSpace",
+            "layout_width": 1700,
+            "layout_height": 2200
+        },
+        "last_modified": "2025-04-07T09:54:10",
+        "filetype": "application/pdf",
+        "languages": [
+            "eng"
+        ],
+        "page_number": 11,
+        "file_directory": ".",
+        "filename": "layout-parser-paper.pdf",
+        "category": "Title",
+        "element_id": "54ee49eac3f4e6098811cda1f9dd0306"
+    },
+    "page_content": "5.1 A Comprehensive Historical Document Digitization Pipeline",
+    "type": "Document"
+}

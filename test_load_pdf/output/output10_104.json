@@ -1,0 +1,42 @@
+{
+    "id": null,
+    "metadata": {
+        "source": "./layout-parser-paper.pdf",
+        "detection_class_prob": 0.9417271614074707,
+        "coordinates": {
+            "points": [
+                [
+                    371.80535888671875,
+                    789.4309566666667
+                ],
+                [
+                    371.80535888671875,
+                    949.9409566666666
+                ],
+                [
+                    1340.930908203125,
+                    949.9409566666666
+                ],
+                [
+                    1340.930908203125,
+                    789.4309566666667
+                ]
+            ],
+            "system": "PixelSpace",
+            "layout_width": 1700,
+            "layout_height": 2200
+        },
+        "last_modified": "2025-04-07T09:54:10",
+        "filetype": "application/pdf",
+        "languages": [
+            "eng"
+        ],
+        "page_number": 10,
+        "file_directory": ".",
+        "filename": "layout-parser-paper.pdf",
+        "category": "NarrativeText",
+        "element_id": "9667b0e42f9d28607c7c13bffb760906"
+    },
+    "page_content": "Fig.4: Illustration of (a) the original historical Japanese document with layout detection results and (b) a recreated version of the document image that achieves much better character recognition recall. The reorganization algorithm rearranges the tokens based on the their detected bounding boxes given a maximum allowed height.",
+    "type": "Document"
+}

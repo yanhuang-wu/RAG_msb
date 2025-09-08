@@ -1,0 +1,43 @@
+{
+    "id": null,
+    "metadata": {
+        "source": "./layout-parser-paper.pdf",
+        "detection_class_prob": 0.5750399231910706,
+        "coordinates": {
+            "points": [
+                [
+                    657.2451171875,
+                    257.4113377777776
+                ],
+                [
+                    657.2451171875,
+                    283.01539111111094
+                ],
+                [
+                    1338.394775390625,
+                    283.01539111111094
+                ],
+                [
+                    1338.394775390625,
+                    257.4113377777776
+                ]
+            ],
+            "system": "PixelSpace",
+            "layout_width": 1700,
+            "layout_height": 2200
+        },
+        "last_modified": "2025-04-07T09:54:10",
+        "filetype": "application/pdf",
+        "languages": [
+            "eng"
+        ],
+        "page_number": 11,
+        "file_directory": ".",
+        "filename": "layout-parser-paper.pdf",
+        "parent_id": "53da8301ac140e0b72cdcf6a7f405918",
+        "category": "ListItem",
+        "element_id": "ab543398222da25b3a9231929162d3a0"
+    },
+    "page_content": "LayoutParser: A Uniﬁed Toolkit for DL-Based DIA",
+    "type": "Document"
+}
