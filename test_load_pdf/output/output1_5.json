@@ -1,0 +1,42 @@
+{
+    "id": null,
+    "metadata": {
+        "source": "./layout-parser-paper.pdf",
+        "coordinates": {
+            "points": [
+                [
+                    45.388888888888886,
+                    1177.5
+                ],
+                [
+                    45.388888888888886,
+                    1205.2777777777776
+                ],
+                [
+                    100.94444444444446,
+                    1205.2777777777776
+                ],
+                [
+                    100.94444444444446,
+                    1177.5
+                ]
+            ],
+            "system": "PixelSpace",
+            "layout_width": 1700,
+            "layout_height": 2200
+        },
+        "last_modified": "2025-04-07T09:54:10",
+        "filetype": "application/pdf",
+        "languages": [
+            "eng"
+        ],
+        "page_number": 1,
+        "file_directory": ".",
+        "filename": "layout-parser-paper.pdf",
+        "parent_id": "0c66db646ac6a0711c37657470c07f81",
+        "category": "UncategorizedText",
+        "element_id": "d5675c23ed41e8d43bfc2b37ef95769d"
+    },
+    "page_content": "4",
+    "type": "Document"
+}

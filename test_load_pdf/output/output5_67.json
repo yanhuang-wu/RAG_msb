@@ -1,0 +1,43 @@
+{
+    "id": null,
+    "metadata": {
+        "source": "./layout-parser-paper.pdf",
+        "detection_class_prob": 0.7211623191833496,
+        "coordinates": {
+            "points": [
+                [
+                    331.2704772949219,
+                    1425.492431640625
+                ],
+                [
+                    331.2704772949219,
+                    1565.7386474609375
+                ],
+                [
+                    1232.4298095703125,
+                    1565.7386474609375
+                ],
+                [
+                    1232.4298095703125,
+                    1425.492431640625
+                ]
+            ],
+            "system": "PixelSpace",
+            "layout_width": 1700,
+            "layout_height": 2200
+        },
+        "last_modified": "2025-04-07T09:54:10",
+        "filetype": "application/pdf",
+        "languages": [
+            "eng"
+        ],
+        "page_number": 5,
+        "file_directory": ".",
+        "filename": "layout-parser-paper.pdf",
+        "parent_id": "6e9df774416cc71548308e324b4bdbb7",
+        "category": "NarrativeText",
+        "element_id": "7d55b80ca5a0c2888ff44b931430b0d8"
+    },
+    "page_content": "2 image = cv2.imread(\"image_file\") # load images 3 model = lp.Detectron2LayoutModel( 4 \"lp://PubLayNet/faster_rcnn_R_50_FPN_3x/config\")",
+    "type": "Document"
+}

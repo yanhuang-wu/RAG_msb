@@ -1,0 +1,43 @@
+{
+    "id": null,
+    "metadata": {
+        "source": "./layout-parser-paper.pdf",
+        "detection_class_prob": 0.6668496131896973,
+        "coordinates": {
+            "points": [
+                [
+                    369.71337890625,
+                    257.4113377777776
+                ],
+                [
+                    369.71337890625,
+                    282.52813720703125
+                ],
+                [
+                    616.9257022222222,
+                    282.52813720703125
+                ],
+                [
+                    616.9257022222222,
+                    257.4113377777776
+                ]
+            ],
+            "system": "PixelSpace",
+            "layout_width": 1700,
+            "layout_height": 2200
+        },
+        "last_modified": "2025-04-07T09:54:10",
+        "filetype": "application/pdf",
+        "languages": [
+            "eng"
+        ],
+        "page_number": 2,
+        "file_directory": ".",
+        "filename": "layout-parser-paper.pdf",
+        "parent_id": "0c66db646ac6a0711c37657470c07f81",
+        "category": "Title",
+        "element_id": "e7e0acf197e89d650d39fa3ce929509e"
+    },
+    "page_content": "2 Z. Shen et al.",
+    "type": "Document"
+}

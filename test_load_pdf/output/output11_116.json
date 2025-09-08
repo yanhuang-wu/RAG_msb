@@ -1,0 +1,41 @@
+{
+    "id": null,
+    "metadata": {
+        "source": "./layout-parser-paper.pdf",
+        "coordinates": {
+            "points": [
+                [
+                    854.661111111111,
+                    1055.311222222222
+                ],
+                [
+                    854.661111111111,
+                    1562.3222222222223
+                ],
+                [
+                    1334.9642777777776,
+                    1562.3222222222223
+                ],
+                [
+                    1334.9642777777776,
+                    1055.311222222222
+                ]
+            ],
+            "system": "PixelSpace",
+            "layout_width": 1700,
+            "layout_height": 2200
+        },
+        "last_modified": "2025-04-07T09:54:10",
+        "filetype": "application/pdf",
+        "languages": [
+            "eng"
+        ],
+        "page_number": 11,
+        "file_directory": ".",
+        "filename": "layout-parser-paper.pdf",
+        "category": "Image",
+        "element_id": "7b4bef740663e512e20b7f77d3a82cf0"
+    },
+    "page_content": "—— iT er ( tive Learning Layout } Annotate Layout Dataset | + ‘Annotation Toolkit ¥ alae Deep Leaming Layout } Model Training & Inference, ¥ ; Handy Data Structures & Post-processing — fai Baa | APIs for Layout Data 4 Text Recognition pr ere carom ¥ a : ayout Structure Visualization & Export |i Vasant sage} The Japanese Document Helpful LayoutParser Digitization Pipeline Modules",
+    "type": "Document"
+}
